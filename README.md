@@ -12,4 +12,6 @@ A deterministic make.fun competition entry that prints a complete, safety-consci
 python3 main.py
 ```
 
-The script writes the same 1,000-character-or-fewer recipe text to `/output/entry.txt` (and to `./out/entry.txt` as a fallback), producing byte-identical output on every run.
+The program writes `/output/entry.txt`.
+
+The script writes the same 1,000-character-or-fewer recipe text to `/output/entry.txt`, producing byte-identical output on every run.

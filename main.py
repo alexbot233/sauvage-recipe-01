@@ -1,4 +1,4 @@
-"""Write the competition recipe to /output/entry.txt (and ./out/entry.txt).
+"""Write the competition recipe to /output/entry.txt.
 
 The entry is a single deterministic UTF-8 text; no network or randomness is used.
 """
@@ -29,4 +29,3 @@ def write_entry(path):
 
 
 write_entry("/output/entry.txt")
-write_entry(os.path.join("out", "entry.txt"))
